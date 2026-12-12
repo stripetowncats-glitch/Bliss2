@@ -1,0 +1,24 @@
+# Void Gem tuning. Damage values are Minecraft health points (2 HP = 1 heart).
+cooldowns:
+  abyssal-charge: 35
+  gravitational-rift: 30
+  event-horizon: 60
+
+abilities:
+  charge-duration-ticks: 300       # 15 seconds (300 ticks), same as the Fire Gem default.
+  minimum-charge-percent: 10
+  full-charge-damage-hp: 16.8       # 8.4 hearts at 100% charge.
+  rift-duration-ticks: 120         # 6 seconds
+  rift-radius: 5.0
+  rift-damage-reduction: 0.50       # 50% less incoming damage
+  horizon-channel-ticks: 40        # 2 seconds
+  horizon-radius: 7.0
+  horizon-pull-force: 0.34
+  horizon-damage-hp: 12.0           # 6 hearts when Event Horizon bursts
+
+passives:
+  enabled: true
+  void-resistance: true             # Resistance I
+  abyssal-power: true               # Speed I
+  dark-hunger-bonus: 0.20            # +20% to the next normal hit on a marked target
+  dark-hunger-mark-ms: 5000          # target stays marked for 5 seconds

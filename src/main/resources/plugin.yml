@@ -1,0 +1,7 @@
+name: VoidGem
+version: 1.0.0
+main: dev.arcmods.voidgem.VoidGemPlugin
+api-version: '1.21'
+depend: [BlissGems]
+authors: [ArcMods]
+description: Adds the Mythic Void Gem to BlissGems.
